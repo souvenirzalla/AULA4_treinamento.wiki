@@ -1,6 +1,6 @@
 # O projeto
 
-Este projeto possui a intenção de criar e aperfeiçoar um programa que permita usuários executarem uma série de treinamentos condicionantes com saguis-comuns. Através de instruções do próprio software e dos 'inputs' dos usuários, o treinamento passa por diferentes etapas de verificação o que pode indicar ou não o sucesso e o prosseguimento para as próximas fases.
+Este projeto possui a intenção de criar e aperfeiçoar um programa que permita usuários executarem uma série de treinamentos condicionantes com saguis-comuns. Através de instruções do próprio software e dos 'inputs' dos usuários, o treinamento passa por diferentes etapas de verificação o que pode indicar ou não o sucesso e o prosseguimento para as próximas fases. Consideramos também essenciais a modularização e o aumento da abstração do programa, que devem ser implementados através do conceito de 'função'.
 
 # Treinamento de saguis-comuns no desenvolvimento de pesquisas em Psicologia, Medicina, Biologia e Neurociências
 
